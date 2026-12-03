@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hamdy Arkoub | Computational Nuclear Materials Researcher</title>
-  <meta name="description" content="Personal academic website of Hamdy Arkoub, computational nuclear materials researcher studying molten salt corrosion, alloy degradation, and multiscale modeling for advanced nuclear systems." />
+  <title>Hamdy Arkoub, Ph.D. | Computational Nuclear Materials Researcher</title>
+  <meta name="description" content="Personal academic website of Hamdy Arkoub, Ph.D., Postdoctoral Researcher at Idaho National Laboratory, studying molten salt corrosion, alloy degradation, computational fusion, and multiscale modeling for advanced nuclear systems." />
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
@@ -115,12 +115,33 @@
       color: #ffffff;
     }
 
+    .profile-panel .degree {
+      font-size: 0.5em;
+      font-weight: 600;
+      color: #b6c2d4;
+      white-space: nowrap;
+    }
+
     .profile-panel .pronouns {
       color: #b6c2d4;
     }
 
     .profile-panel h2 {
       color: #55a7ff;
+    }
+
+    .profile-panel .affiliation {
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.45;
+      margin: 14px 0 22px;
+    }
+
+    .profile-panel .affiliation span {
+      display: block;
+      color: #b6c2d4;
+      font-weight: 500;
     }
   </style>
 </head>
@@ -149,13 +170,16 @@
         <div class="photo-fallback">HA</div>
       </div>
 
-      <h1>Hamdy<br>Arkoub</h1>
+      <h1>Hamdy<br>Arkoub<span class="degree">, Ph.D.</span></h1>
       <p class="pronouns">Computational Nuclear Materials</p>
       <h2>Researcher</h2>
-      <h2> </h2>
+      <p class="affiliation">
+        Postdoctoral Researcher
+        <span>Idaho National Laboratory</span>
+      </p>
       <div class="social-links" aria-label="Profile links">
         <a href="https://github.com/HamdyArkoub3" target="_blank" rel="noopener" title="GitHub">GH</a>
-        <a href="https://scholar.google.com/citations?user=6HetfTYAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar">GS</a>
+        <a href="https://scholar.google.com/citations?user=6HetfTYAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar">GS</a>
         <a href="https://orcid.org/0000-0002-3512-9491" target="_blank" rel="noopener" title="ORCID">iD</a>
         <a href="https://www.linkedin.com/in/hamdyarkoub3/" target="_blank" rel="noopener" title="LinkedIn">in</a>
       </div>
@@ -169,7 +193,7 @@
           <h2>Summary</h2>
         </div>
         <p class="lead">
-          My work focuses on multiscale modeling of materials behavior in advanced nuclear energy systems, with particular interest in molten salt corrosion, reactive interfaces, radiation damage, and fusion systems. I use modeling tools to connect atomic-scale behavior with long-term materials performance in extreme environments.
+          I am a Postdoctoral Researcher in the Computational Mechanics and Materials Department at Idaho National Laboratory (INL). My work focuses on multiscale modeling of materials behavior in advanced nuclear energy systems, with particular interest in molten salt corrosion, reactive interfaces, radiation damage, and computational fusion. I use modeling tools to connect atomic-scale behavior with long-term materials performance in extreme environments.
         </p>
         <p>
           Beyond research, I have a huge passion for the history of Egypt, and I developed a framework to connect its vast history together in one "multiscale" picture!
@@ -235,7 +259,7 @@
           <div class="research-text">
             <div class="research-title-row">
               <span class="card-icon">01</span>
-              <h3>Molten Salt Corrosion & Reactive Interfaces</h3>
+              <h3>Molten Salt Corrosion &amp; Reactive Interfaces</h3>
             </div>
             <p>
               A central theme of my work is understanding molten salt corrosion of Ni-based alloys for advanced nuclear systems. Modeling surface reactivity in molten salts is challenging because corrosion involves coupled chemistry, charge transfer, and evolving interfaces.
@@ -252,13 +276,13 @@
           <div class="research-text">
             <div class="research-title-row">
               <span class="card-icon">02</span>
-              <h3>Fusion Systems & Engineering-Scale Modeling</h3>
+              <h3>Computational Fusion &amp; Engineering-Scale Modeling</h3>
             </div>
             <p>
-              My future research direction expands this multiscale background toward fusion energy systems, where materials must operate under coupled thermal, mechanical, chemical, and irradiation extremes.
+              My research now includes computational fusion: engineering-scale modeling for fusion energy applications, including tritium transport and plasma-facing materials. In fusion systems, materials must operate under coupled thermal, mechanical, chemical, and irradiation extremes.
             </p>
             <p>
-              This includes finite element analysis and multiphysics simulation using tools such as MOOSE to study transport, degradation, and materials performance in fusion-relevant environments.
+              At INL, I build on my multiscale background using finite element analysis and multiphysics simulation with tools such as MOOSE and TMAP8 to study tritium transport, material degradation, and performance in fusion-relevant environments.
             </p>
           </div>
           <div class="research-image">
@@ -293,7 +317,7 @@
               <a class="slide" href="https://doi.org/10.1021/acsami.5c06557" target="_blank" rel="noopener">
                 <img src="assets/publications/acs-ami-2025.jpg" alt="Graphical abstract for ACS Applied Materials and Interfaces 2025 paper">
                 <div class="slide-caption">
-                  <strong>ACS Applied Materials & Interfaces, 2025</strong>
+                  <strong>ACS Applied Materials &amp; Interfaces, 2025</strong>
                   <span>Surface orientation-dependent corrosion of NiCr in molten FLiNaK</span>
                 </div>
               </a>
