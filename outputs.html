@@ -41,11 +41,46 @@
       color: #ffffff;
     }
 
-    .publication,
+    /* One card per section */
+    .publication-list {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      border-radius: 20px;
+      box-shadow: 0 22px 50px rgba(15, 23, 42, 0.12);
+      padding: 6px 30px;
+      display: block;
+    }
+
+    /* Each entry becomes a flat row */
+    .publication {
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      backdrop-filter: none;
+      transform: none;
+      margin: 0;
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.10);
+    }
+
+    .publication:last-child {
+      border-bottom: none;
+    }
+
+    .publication:hover {
+      transform: none;
+      box-shadow: none;
+    }
+
     .slider-window {
       background: rgba(255, 255, 255, 0.78);
       border: 1px solid rgba(15, 23, 42, 0.12);
       box-shadow: 0 22px 50px rgba(15, 23, 42, 0.12);
+    }
+
+    @media (max-width: 640px) {
+      .publication-list { padding: 4px 18px; }
     }
 
     .publication h3,
